@@ -5,5 +5,5 @@ Hi! We are Mod creator team. We Created First Bangladeshi Railway Mod. We also w
 
 MurikhaXD : Owner and Modeler and Json Maker
 Tahsin Hossain Arafat : Helped To make EMD_GT38ACL and Some Coaches
-Asraful Islam Siam : Helped To make Textures 
+Asraful Islam Siam : Helped To make Textures and `realistic` named train Model owner
 TurboMamaXD : Helped to make Alco Locomotives
